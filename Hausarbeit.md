@@ -6,6 +6,8 @@
 
 ## Die Entwicklung der ersten Rechner mit Transistoren
 
+## Die Entwicklung der Rechner mit integrierten Schaltkreisen
+
 ## Zusammenfassung
 
 ## Literaturverzeichniss
