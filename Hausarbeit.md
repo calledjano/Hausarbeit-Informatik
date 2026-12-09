@@ -8,6 +8,9 @@
 
 ## Die Entwicklung der Rechner mit integrierten Schaltkreisen
 
+## Die Zeit der mobilen Endgeräte
+
+
 ## Zusammenfassung
 
 ## Literaturverzeichniss
