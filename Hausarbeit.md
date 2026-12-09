@@ -2,6 +2,8 @@
 
 ## Die Ersten Computer bis 1945
 
+Heute gilt Konrad Zuse als der Erfinder des Computers.
+
 ## Die Entwicklung des Röhrencomputers
 
 ## Die Entwicklung der ersten Rechner mit Transistoren
